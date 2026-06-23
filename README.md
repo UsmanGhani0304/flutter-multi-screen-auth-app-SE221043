@@ -1,7 +1,7 @@
 # Flutter Multi-Screen Authentication App
 
-**Student Name:** Hadi Raza  
-**Student ID:** se231108
+**Student Name:** Usman Ghani  
+**Roll Number:** SE221043
 
 ## Project Overview
 
